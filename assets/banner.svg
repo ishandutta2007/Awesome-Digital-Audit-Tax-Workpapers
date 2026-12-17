@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="320">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="50%" stop-color="#111c33"/>
+      <stop offset="100%" stop-color="#091526"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)" opacity="0.6"/>
+
+  <!-- Dynamic Glowing Orbs (Background) -->
+  <circle cx="220" cy="110" r="180" fill="url(#orb1)">
+    <animate attributeName="cx" values="220;280;220" dur="10s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="110;150;110" dur="12s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="980" cy="210" r="200" fill="url(#orb2)">
+    <animate attributeName="cx" values="980;920;980" dur="11s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="210;160;210" dur="9s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Dynamic Animated Ledger / Audit Trend Line (Background) -->
+  <path d="M 60 250 Q 260 210 460 235 T 860 190 T 1140 140" fill="none" stroke="url(#accentGrad)" stroke-width="2" stroke-dasharray="8 6" opacity="0.35">
+    <animate attributeName="stroke-dashoffset" from="0" to="-56" dur="4s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- Subtle Floating Audit Checkmarks / Nodes (Background) -->
+  <g opacity="0.28">
+    <rect x="70" y="42" width="110" height="34" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1">
+      <animate attributeName="y" values="42;34;42" dur="6s" repeatCount="indefinite"/>
+    </rect>
+    <text x="125" y="64" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#7dd3fc" text-anchor="middle">Trial Balance ✓</text>
+
+    <rect x="1010" y="48" width="120" height="34" rx="8" fill="#1e293b" stroke="#34d399" stroke-width="1">
+      <animate attributeName="y" values="48;56;48" dur="7s" repeatCount="indefinite"/>
+    </rect>
+    <text x="1070" y="70" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#6ee7b7" text-anchor="middle">Audit Trail ✓</text>
+  </g>
+
+  <!-- Foreground Safe Backdrop for Title & Subtitle -->
+  <rect x="140" y="68" width="920" height="184" rx="14" fill="#0b1120" fill-opacity="0.72" stroke="#334155" stroke-width="1"/>
+
+  <!-- Foreground Title & Subtitle (Always Crisp & Unobstructed) -->
+  <text x="600" y="138" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="38" font-weight="800" fill="#f8fafc" text-anchor="middle" letter-spacing="-0.5">
+    Awesome Digital Audit &amp; Tax Workpapers
+  </text>
+
+  <rect x="440" y="156" width="320" height="3" rx="1.5" fill="url(#accentGrad)"/>
+
+  <text x="600" y="192" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="500" fill="#cbd5e1" text-anchor="middle">
+    Curated SaaS Platforms &amp; Open-Source Ecosystem for Electronic Audit Binders
+  </text>
+
+  <text x="600" y="224" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#94a3b8" text-anchor="middle">
+    Trial Balance Lead Sheets • Close Checklists • PBC Portals • Tax Automation
+  </text>
+</svg>
