@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Xero Workpapers](https://xero.com)**  
-
-  Cloud-based compliance and year-end accounting workpapers integrated directly with Xero ledgers, providing standardized schedules, tick-and-tie checklists, and review notes.
-
-
-
-- **[Karbon](https://karbonhq.com)**  
-
-  Collaborative practice management platform built for accounting and tax firms unifying client email, recurring tax/audit workflows, PBC task assignments, and workpaper checklists.
-
-
-
-- **[Caseware Working Papers / Caseware Cloud](https://caseware.com)**  
-
-  Industry-standard audit, assurance, and financial reporting software offering automated trial balance imports, lead sheets, audit sampling, and dynamic financial statement generation.
-
-
-
-- **[FloQast](https://floqast.com)**  
-
-  Accounting workflow automation and close management platform helping controllers and auditors coordinate month-end close checklists, flux analysis, and reconciliation sign-offs.
-
-
-
-- **[BlackLine](https://blackline.com)**  
-
-  Enterprise financial close, account reconciliation, and journal-entry automation cloud delivering standardized audit workpapers, segregation-of-duties controls, and auditor portals.
-
-
-
-- **[Wolters Kluwer CCH ProSystem fx Engagement](https://wolterskluwer.com)**  
-
-  Comprehensive trial balance and electronic paperless audit binder solution enabling accounting firms to link Excel/Word workpapers, track review notes, and lock down audit files.
-
-
-
-- **[Thomson Reuters UltraTax CS & Workpapers CS](https://thomsonreuters.com)**  
-
-  Integrated tax preparation and trial-balance workpaper suite providing automated source-document scanning, tickmarks, binder indexing, and multi-state tax compliance.
-
-
-
-- **[TaxDome](https://taxdome.com)**  
-
-  All-in-one practice management platform for tax and accounting firms combining a branded client portal, document organizers, e-signatures, CRM, and automated pipeline workflows.
-
-
-
-- **[Canopy](https://getcanopy.com)**  
-
-  Cloud practice management suite for tax professionals featuring IRS transcript integration, client file sharing, automated PBC reminders, and time/billing tools.
-
-
-
-- **[Ignition](https://ignitionapp.com)**  
-
-  Client engagement, proposal, and automated billing platform allowing accounting and tax firms to send digital engagement letters, define scope, and collect payments automatically.
+| Product | Description | Pricing (Starting Tier) | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Xero Workpapers](https://xero.com)** | Cloud-based compliance and year-end accounting workpapers integrated directly with Xero ledgers, providing standardized schedules, tick-and-tie checklists, and review notes. | Included at $0 extra cost for Xero Partners at Silver status or above; New/Bronze partners pay standard Xero Practice Manager fees. | 60-day free trial for classic Workpapers (restricted to master admin & assigned staff in Xero Partner Hub; requires active client Xero ledger). |
+| **[Karbon](https://karbonhq.com)** | Collaborative practice management platform built for accounting and tax firms unifying client email, recurring tax/audit workflows, PBC task assignments, and workpaper checklists. | Team Plan starts at **$59/user/month** (billed annually) or **$79/user/month** (billed monthly, 4-user minimum). | No self-serve free tier or public free trial; sales-assisted demo & pilot access available upon booking a consultation. |
+| **[Caseware Working Papers / Caseware Cloud](https://caseware.com)** | Industry-standard audit, assurance, and financial reporting software offering automated trial balance imports, lead sheets, audit sampling, and dynamic financial statement generation. | Quote-based licensing (typically initial base fee for 2–5 seats plus annual maintenance). | No direct free tier or free trial from Caseware; third-party cloud hosts offer ~7-day hosting trials (requires valid Caseware license). |
+| **[FloQast](https://floqast.com)** | Accounting workflow automation and close management platform helping controllers and auditors coordinate month-end close checklists, flux analysis, and reconciliation sign-offs. | Baseline packages estimated at **$10,000–$12,000/year** (~$999/month), plus $5,000–$30,000+ one-time implementation fee. | No free tier or self-serve free trial; evaluation is via a customized live product demo. |
+| **[BlackLine](https://blackline.com)** | Enterprise financial close, account reconciliation, and journal-entry automation cloud delivering standardized audit workpapers, segregation-of-duties controls, and auditor portals. | Entry-level annual contracts estimated starting around **$17,500/year** (scales by modules, users, and ERP entities). | No free tier or self-serve free trial; evaluation is via a guided demo and sales scoping consultation. |
+| **[Wolters Kluwer CCH ProSystem fx Engagement](https://wolterskluwer.com)** | Comprehensive trial balance and electronic paperless audit binder solution enabling accounting firms to link Excel/Word workpapers, track review notes, and lock down audit files. | Quote-based licensing (scaled by firm size, user seats, and modules; on-premise/cloud hosting costs extra). | No free tier or self-serve free trial; customized live demonstrations available via Wolters Kluwer sales. |
+| **[Thomson Reuters UltraTax CS & Workpapers CS](https://thomsonreuters.com)** | Integrated tax preparation and trial-balance workpaper suite providing automated source-document scanning, tickmarks, binder indexing, and multi-state tax compliance. | Quote-based (Unlimited Use or Per-Return Pricing; cloud hosting adds ~$99–$249/user/month). | No direct free tier or free trial; third-party hosts offer ~15-day hosting trials (requires valid Thomson Reuters license). |
+| **[TaxDome](https://taxdome.com)** | All-in-one practice management platform for tax and accounting firms combining a branded client portal, document organizers, e-signatures, CRM, and automated pipeline workflows. | Core platform starts at **$1,500/year** (covers up to 150 active client accounts and 20 team member seats). | No free tier or general free trial; **14-day free trial** for the optional AI Add-on ($200/month after trial, once per firm, payment method required). |
+| **[Canopy](https://getcanopy.com)** | Cloud practice management suite for tax professionals featuring IRS transcript integration, client file sharing, automated PBC reminders, and time/billing tools. | Standard Plan starts at **$74/user/month** (billed annually) or **$93/user/month** (billed monthly). | No permanent free tier; trial access is unlocked and customized through a sales demo/consultation. |
+| **[Ignition](https://ignitionapp.com)** | Client engagement, proposal, and automated billing platform allowing accounting and tax firms to send digital engagement letters, define scope, and collect payments automatically. | Solo Plan starts at **$39/month** (billed annually) or **$49/month** (billed monthly; capped at 1 user, 20 active clients, <$150k revenue). | **14-day free trial** (no credit card required upfront; includes $0 platform processing fees on up to $10,000 in test client payments). |
 
 
 
